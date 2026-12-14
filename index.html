@@ -1647,7 +1647,7 @@ function renderResult(R,root,past){root=root||$("vRes");const V=root,q=id=>V.que
   <div class="stats stag">
     <div class="stat"><b>${fmt(R.dur)}</b><span>${esc(t("st")[0])}</span></div>
     <div class="stat"><b data-count="${S.wpm}">0</b><span>${esc(t("st")[1])}</span></div>
-    <div class="stat"><b data-count="${S.fillers}">0</b><span>${esc(t("st")[2])} · "${esc(S.ftop)}"</span></div>
+    <div class="stat"><b><bdi data-count="${S.fillers}">0</bdi>+</b><span>${esc(t("st")[2])}</span></div>
     <div class="stat"><b data-count="${S.pauses}">0</b><span>${esc(t("st")[3])}</span></div>
   </div>
   <div class="tabs" role="tablist">${t("tabs").map((n,i)=>`<button role="tab" aria-selected="${i===tab}" data-tab="${i}">${esc(n)}${i?` · ${counts[i-1]}`:""}</button>`).join("")}</div>
