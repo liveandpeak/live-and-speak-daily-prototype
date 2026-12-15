@@ -1378,7 +1378,8 @@ function renderTasks(){
   const h=`<ul>`+row(sp,t("tkSpeak"),sp?t("tkSpeakD").replace("{s}",it.s):t("tkSpeakS").replace("{m}",maxMin),"tkRecBtn")+
     row(cd,t("tkCards"),cd?(deck.length?t("fcDone"):t("tkCardsNone")):t("tkCardsS").replace("{n}",q).replace("{m}",Math.max(1,Math.round(q*20/60))),"tkRevBtn")+`</ul>`;
   if(box.dataset.h===h)return;box.dataset.h=h;box.innerHTML=h;
-  $("tkRecBtn").onclick=()=>tkJump(todayItem()?$("doneBox"):document.querySelector("#vToday .hero"));
+  /* the done box only exists when the card itself does not say "done"; otherwise the card gets the highlight */
+  $("tkRecBtn").onclick=()=>tkJump(todayItem()&&$("doneBox").firstChild?$("doneBox").firstChild:document.querySelector("#vToday .hero"));
   $("tkRevBtn").onclick=()=>tkJump($("tdCards"));
 }
 function scrollUnder(el){if(!el)return;
