@@ -37,7 +37,7 @@ button:focus-visible,label:focus-visible,input:focus-visible{outline:3px solid v
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:12px 18px;background:color-mix(in srgb,var(--bg) 78%,transparent);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px)}
 .top:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;pointer-events:none;background:linear-gradient(color-mix(in srgb,var(--bg) 60%,transparent),transparent)}
 .brand{flex:1;line-height:1.1}.brand b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:min(1.375rem,22px);display:block}
-.brand span{font-size:0.875rem;color:var(--muted)}.logo{flex:none;width:40px;height:40px}
+.brand span{font-size:0.875rem;color:var(--muted)}.setLogo{display:block;width:48px;height:48px;margin:28px auto 0}.logo{flex:none;width:40px;height:40px}
 .pill{display:inline-flex;align-items:center;gap:5px;height:36px;padding:0 12px;border-radius:999px;background:var(--card);font-weight:700;font-size:0.9375rem}
 .pill svg{width:18px;height:18px;color:var(--orange)}
 .seg{display:inline-flex;background:var(--card);border-radius:999px;padding:3px}
@@ -1055,7 +1055,8 @@ body.chalOn main{padding:calc(34px + env(safe-area-inset-top)) 18px calc(44px + 
         <h3 class="lab2" data-i="setReset"></h3><p class="note" data-i="setResetD"></p>
         <div class="actions" style="margin-top:12px"><button class="btn ghost" id="restartBtn" data-i="restartNow"></button></div>
       </div>
-      <p class="note" style="text-align:center">Live and Speak Daily · The Fluency Reset · <span data-i="proto"></span></p>
+      <svg class="setLogo" viewBox="0 0 100 100" aria-hidden="true"><circle cx="25" cy="25" r="18.5" fill="#fff" stroke="#CFC7C0" stroke-width="5.5"/><circle cx="75" cy="25" r="18.5" fill="#E3C3B7" stroke="#AB431C" stroke-width="5.5"/><circle cx="25" cy="75" r="18.5" fill="#C5D0C7" stroke="#3F6C53" stroke-width="5.5"/><circle cx="75" cy="75" r="18.5" fill="#C1C7E9" stroke="#3246C1" stroke-width="5.5"/><path d="m16.5 75.5 6 6 11-12" fill="none" stroke="#3F6C53" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <p class="note" style="text-align:center;margin-top:8px">Live and Speak Daily · The Fluency Reset · <span data-i="proto"></span></p>
     </section>
     <section id="vInfo" hidden></section>
   </main>
